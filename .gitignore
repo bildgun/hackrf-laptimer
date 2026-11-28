@@ -3,3 +3,5 @@ __pycache__/
 /laptimer/logs/
 /recordings/
 /laptimer/settings.json
+/laptimer/tests_video/*.mp4
+/laptimer/tests_video/*.jpg
